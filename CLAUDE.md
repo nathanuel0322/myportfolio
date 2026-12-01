@@ -26,7 +26,7 @@ Project/experience content lives in `src/projectarr.ts` as typed arrays (`projec
 - The desktop nav only shows at ≥1440px (`header.css`); below that the drawer button is used. Six links + "Contact me" don't fit on one row any narrower — re-check the breakpoint if adding a link.
 
 ## File-name case
-Several component files are lowercase (`mywork.tsx`, `aboutmeskills.tsx`, `specialized.tsx`, `contactme.tsx`, `topblock.tsx`). Import them with the exact on-disk case: macOS ignores case so mismatches build locally but break on Linux.
+Several component files are lowercase (`mywork.tsx`, `aboutmeskills.tsx`, `specialized.tsx`, `contactme.tsx`, `topblock.tsx`). Import them with the exact on-disk case: macOS ignores case, so mismatches build locally but break on Linux.
 
 ## Animation
 Import from `@react-spring/web`, not the `react-spring` umbrella package — the umbrella package pulls in unused `@react-spring/native` (React Native/Metro/Jest toolchain) as a transitive dependency, which was the source of most npm audit / Dependabot findings (fixed in `5f7d88c`).
@@ -44,11 +44,11 @@ None. Tailwind v3's build-time dep chain (`chokidar`/`braces`/`micromatch`/`fast
 
 ## Tailwind v4
 - Tailwind v4 is wired in through `@tailwindcss/vite` in `vite.config.ts`. There is no `tailwind.config.js` or `postcss.config.js`; the config is CSS-first, in `src/index.css` (`@theme` holds `--color-custom_yellow`).
-- Preflight is deliberately not imported. The v3 setup never loaded `@tailwind base`, and the hand-written CSS depends on browser defaults. Importing `tailwindcss` in full would pull preflight in.
-- `tailwindcss/utilities.css` is imported without a layer so utilities keep v3's cascade against the unlayered custom CSS. Layered utilities would always lose to it.
+- Preflight is deliberately not imported. The v3 setup never loaded `@tailwind base`, and the handwritten CSS depends on browser defaults. Importing `tailwindcss` in full would pull preflight in.
+- `tailwindcss/utilities.css` is imported without a layer, so utilities keep v3's cascade against the unlayered custom CSS. Layered utilities would always lose to it.
 - Important modifiers use the v4 trailing form (`bg-black!`, not `!bg-black`).
 - Before/after Playwright screenshots (full page at 375/1024/1440 px, plus the mobile drawer) matched pixel for pixel. The only difference was the frame shown by the animated widgie GIF.
 
 ## Spelling and grammar
 
-`copycheck` (`~/SideWork/copycheck`) checks user-facing text with cspell and a local LanguageTool server. The local pre-commit hook runs `copycheck --staged --warn`, so it only warns; it lives in `.git/hooks`, not the repo, so a fresh clone needs `copycheck hook`. Run `copycheck` before committing copy changes and fix real mistakes. Proper nouns and project words go in `cspell.json`.
+`copycheck` (`~/SideWork/copycheck`) checks user-facing text with cspell and a local LanguageTool server. `.githooks/pre-commit` and `.githooks/pre-push` run it on the staged lines and on the commits being pushed (tracked hooks: `git config core.hooksPath .githooks` on a fresh clone). `predeploy` runs it over `src` and `index.html`, since `npm run deploy` publishes from a separate gh-pages clone and skips the push hook. All three only warn. Before committing, pushing or deploying copy changes, run `/grammar-check` (`.claude/skills/grammar-check`) and fix real mistakes. Proper nouns go in `cspell.json`. Accepted false positives: `NextJS`/`NodeJS` and "no space after period" in `projectarr.ts` descriptions (the `.` bullet delimiter).

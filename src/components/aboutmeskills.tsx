@@ -50,8 +50,8 @@ export default function AboutMeSkills() {
                 </animated.h1>
                 <animated.p style={{ ...props[2], ...props[0] }}>
                     Hi! I'm Nathanuel, a graduate from New York University with a Bachelor's Degree in Computer Science.
-                    I'm a Full Stack developer with experience in React, React Native, HTML, CSS, JavaScript, Python,
-                    Java, and SQL. I'm currently looking for a full time position as a software engineer or full stack
+                    I'm a full-stack developer with experience in React, React Native, HTML, CSS, JavaScript, Python,
+                    Java, and SQL. I'm currently looking for a full-time position as a software engineer or full-stack
                     developer.
                 </animated.p>
                 <animated.p style={{ ...props[3], ...props[0] }}>
@@ -77,9 +77,9 @@ export default function AboutMeSkills() {
                     MY <span>SKILLS</span>
                 </animated.h1>
                 <animated.p style={{ ...props[5], ...props[1] }}>
-                    I have gotten hands on with various languages and frameworks, but ReactJS and TypeScript are my
+                    I have gotten hands-on with various languages and frameworks, but ReactJS and TypeScript are my
                     strengths when it comes to frontend development, and I build cross-platform mobile apps with React
-                    Native and Expo. On the backend I work with NodeJS, ExpressJS, PostgreSQL, Supabase, and Firebase,
+                    Native and Expo. On the backend I work with Node.js, Express.js, PostgreSQL, Supabase, and Firebase,
                     and I deploy to Cloudflare and Vercel. I also run a five-node Proxmox homelab, and I'm very
                     knowledgeable in Git and GitHub, which I've used for both solo and collaborative projects.
                 </animated.p>
