@@ -203,7 +203,7 @@ export const experiences = [
     },
     {
         title: "Bell Curves, Curvebreakers & Method Learning",
-        description: `Tutored |SAT|, |ACT|, and STEM students at the tutoring company, under its earlier names, before it became Infinite Academics`,
+        description: `Delivered |data-driven SAT prep| across all sections for |three premier New York tutoring organizations|.Provided targeted remediation in |Algebra 1|, |Algebra 2|, and |Pre-Algebra| so students meet state standards`,
         location: "On-site",
         range: "Nov. 2024 - Aug. 2026",
         role: "Instructor",
