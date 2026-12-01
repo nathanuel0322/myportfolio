@@ -8,7 +8,7 @@
         "build": "vite build",
         "dev": "vite --host",
         "preview": "vite preview",
-        "predeploy": "npm run build",
+        "predeploy": "if command -v copycheck >/dev/null; then copycheck src index.html --warn; fi && npm run build",
         "deploy": "gh-pages -d dist"
     },
     "dependencies": {
