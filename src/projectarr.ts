@@ -192,7 +192,7 @@ export const homelabProjects: HomelabProject[] = [
 export const experiences = [
     {
         title: "Infinite Academics",
-        description: `Tutored |SAT|, |ACT|, and STEM subjects for a roster of |15+ students|, running live sessions over |Zoom| booked
+        description: `Tutored |SAT|, |ACT|, and STEM subjects for a roster of |75+ students|, running live sessions over |Zoom| booked
         through |Square Appointments|.Maintained detailed per-student |Notion| logs tracking score history, strengths, gaps, and
         techniques taught, including |Desmos|-based methods for the math section.Built out each student's private |Thinkific| course
         after every session with recordings, homework, and curated practice question sets.Built internal automation tooling that
@@ -205,7 +205,7 @@ export const experiences = [
         title: "Bell Curves, Curvebreakers & Method Learning",
         description: `Delivered |data-driven SAT prep| across all sections for |three premier New York tutoring organizations|.Provided targeted remediation in |Algebra 1|, |Algebra 2|, and |Pre-Algebra| so students meet state standards`,
         location: "On-site",
-        range: "Nov. 2024 - Aug. 2026",
+        range: "Nov. 2025 - Aug. 2026",
         role: "Instructor",
     },
     {
