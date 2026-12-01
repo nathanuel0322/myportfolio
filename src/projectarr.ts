@@ -66,7 +66,7 @@ export const projects = [
         picture: PGOWPImage,
         title: "Prestigious Gaming on Wheels Plus",
         description:
-            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| with a password-protected admin page to approve or decline requests, automatic deposit refunds, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews",
+            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| move through pending, confirmed, postponed, and cancelled states, with confirmation emails, scheduled reminders, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews",
         link1: "https://www.prestigiousgamingonwheelsplus.com/",
         inprogress: false,
         sourceCode: "https://github.com/nathanuel0322/pgowp",
