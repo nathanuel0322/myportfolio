@@ -20,8 +20,8 @@ export const projects = [
     {
         title: "Infinite Academics Platform",
         description:
-            "|Full stack| operations platform for Infinite Academics, the tutoring company I teach for.|React 19| and |Vite| frontend backed by an |Express 5| API and |PostgreSQL| through |Drizzle ORM|, with typed clients generated from an |OpenAPI| spec.Weekly |4R Scorecard| (Reviews, Referrals, Retention, Revenue) and utilization dashboards for tutors and managers.|Family portal|, online courses, in-app messaging, and a companion |mobile app|.Read-only |Square| bookings import and |Clerk| staff approval with an audit trail",
-        inprogress: true,
+            "|Full stack| operations platform for Infinite Academics, the tutoring company I taught for.|React 19| and |Vite| frontend backed by an |Express 5| API and |PostgreSQL| through |Drizzle ORM|, with typed clients generated from an |OpenAPI| spec.Weekly |4R Scorecard| (Reviews, Referrals, Retention, Revenue) and utilization dashboards for tutors and managers.|Family portal|, online courses, in-app messaging, and a companion |mobile app|.Read-only |Square| bookings import and |Clerk| staff approval with an audit trail",
+        inprogress: false,
     },
     {
         title: "Fishers of Men",
@@ -162,14 +162,14 @@ export const homelabProjects: HomelabProject[] = [
         picture: "https://brands.home-assistant.io/_/cloudflare/logo@2x.png",
         title: "Cloudflare Tunnel",
         description:
-            "|Cloudflare Tunnel| running in an |LXC container| on Proxmox for |secure remote access| to homelab services |without opening any ports| on the router.Requests are proxied through |Cloudflare| with |DNS| and |access policies| managed from the Cloudflare dashboard",
+            "|Cloudflare Tunnel| running in an |LXC container| on Proxmox for |secure remote access| to homelab services |without opening any ports| for them on the router.Requests are proxied through |Cloudflare| with |DNS| and |access policies| managed from the Cloudflare dashboard",
         inprogress: false,
     },
     {
         picture: "https://brands.home-assistant.io/_/tailscale/logo@2x.png",
         title: "Tailscale Mesh VPN",
         description:
-            "|Tailscale| connects every node in the cluster over an encrypted mesh for secure remote administration from anywhere.Runs alongside the Cloudflare Tunnel for family-facing services, with no ports ever forwarded on the router",
+            "|Tailscale| connects every node in the cluster over an encrypted mesh for secure remote administration from anywhere.Runs alongside the Cloudflare Tunnel for family-facing services, with no router ports needed for remote administration or family-facing services",
         inprogress: false,
     },
     {
@@ -192,13 +192,20 @@ export const homelabProjects: HomelabProject[] = [
 export const experiences = [
     {
         title: "Infinite Academics",
-        description: `Tutor |SAT|, |ACT|, and STEM subjects for a roster of |15+ students|, running live sessions over |Zoom| booked
-        through |Square Appointments|.Maintain detailed per-student |Notion| logs tracking score history, strengths, gaps, and
-        techniques taught, including |Desmos|-based methods for the math section.Build out each student's private |Thinkific| course
-        after every session with recordings, homework, and curated practice question sets.Building internal automation tooling that
-        turns daily bookings into session-plan checklists and generates Notion recaps and Thinkific chapters from session transcripts`,
+        description: `Tutored |SAT|, |ACT|, and STEM subjects for a roster of |15+ students|, running live sessions over |Zoom| booked
+        through |Square Appointments|.Maintained detailed per-student |Notion| logs tracking score history, strengths, gaps, and
+        techniques taught, including |Desmos|-based methods for the math section.Built out each student's private |Thinkific| course
+        after every session with recordings, homework, and curated practice question sets.Built internal automation tooling that
+        turned daily bookings into session-plan checklists and generated Notion recaps and Thinkific chapters from session transcripts`,
         location: "On-site",
-        range: "Aug. 2026 - Present",
+        range: "Aug. 2026 - Nov. 2026",
+        role: "Instructor",
+    },
+    {
+        title: "Bell Curves, Curvebreakers & Method Learning",
+        description: `Tutored |SAT|, |ACT|, and STEM students at the tutoring company, under its earlier names, before it became Infinite Academics`,
+        location: "On-site",
+        range: "Nov. 2024 - Aug. 2026",
         role: "Instructor",
     },
     {
