@@ -37,10 +37,11 @@ The "My Homelab" section is sourced from `../homelab` (a separate private repo).
 ## Dependency vulnerability history
 - `esbuild` (GHSA-67mh-4wv8-2f99, dev-server request forgery) — fixed in `a9b5449` by bumping `vite` ^4.5.5 → ^6.4.3 (pulls esbuild 0.25+); `@vitejs/plugin-react` and `vite-plugin-svgr` bumped alongside for compatibility.
 - `js-yaml` (CVE-2026-59869/59870, quadratic-CPU DoS via YAML merge keys) — fixed by `npm audit fix` plus removal of the `react-spring` umbrella package's React Native toolchain in `5f7d88c`, which was the other source of the vulnerable 3.x line.
-- Tailwind v3 build chain (`chokidar`/`braces`/`micromatch`/`fast-glob`, the last Dependabot alert): fixed by migrating to Tailwind v4 (`tailwindcss` ^4 + `@tailwindcss/vite`), which drops `postcss`/`autoprefixer` and the v3 file watcher/glob dependencies.
+- Tailwind v3 build chain (`chokidar`/`braces`/`micromatch`/`fast-glob`, then the only open Dependabot alert): fixed by migrating to Tailwind v4 (`tailwindcss` ^4 + `@tailwindcss/vite`), which drops `postcss`/`autoprefixer` and the v3 file watcher/glob dependencies.
+- `cross-spawn` (GHSA-ghv9-86vm-4v8m, Dependabot #165, critical; Windows batch-file command injection), dev-only via `eslint-plugin-react-hooks` → `eslint` 8: fixed by `npm audit fix` (7.0.6 → 7.1.2, lockfile only).
 
 ## Known remaining vulnerabilities
-None. Tailwind v3's build-time dep chain (`chokidar`/`braces`/`micromatch`/`fast-glob`), the source of the last Dependabot alert, was removed by the Tailwind v4 migration (see below). `npm audit` reports 0 vulnerabilities. `fast-glob`/`micromatch`/`braces` are still in the tree via `gh-pages` → `globby`, at patched versions.
+None. `npm audit` reports 0 vulnerabilities. `fast-glob`/`micromatch`/`braces` are still in the tree via `gh-pages` → `globby`, at patched versions.
 
 ## Tailwind v4
 - Tailwind v4 is wired in through `@tailwindcss/vite` in `vite.config.ts`. There is no `tailwind.config.js` or `postcss.config.js`; the config is CSS-first, in `src/index.css` (`@theme` holds `--color-custom_yellow`).
