@@ -6,6 +6,7 @@ import motivationImage from "./assets/images/motivation.jpg";
 import AceWiseImage from "./assets/images/Acewise.png";
 import PGOWPImage from "./assets/images/PrestigiousPoster.jpg";
 import MobuImage from "./assets/images/mobulogowbackground.png";
+import ABetterImpactImage from "./assets/images/abetterimpact.jpg";
 
 export const projects = [
     // picture, Title, Description and Link
@@ -37,12 +38,13 @@ export const projects = [
         inprogress: false,
     },
     {
+        picture: ABetterImpactImage,
         title: "A Better Impact",
-        description: `|ReactJS| platform for influencers to connect with climate-conscious brands and promote |sustainable products|.Uses |Supabase|
-        for database management and authentication, and |BackBlaze| for secure file storage.Implemented |TikTok| and |Instagram| API to fetch creators'
-        most recent statistics for brands and even other creators to view. Created a |beautifully modern| interface for users to easily navigate
-        and connect with brands`,
+        description:
+            "|React| and |TypeScript| creator marketplace that pairs climate-minded |TikTok| and |Instagram| creators with |clean energy| brands.Creators, brands, and talent agencies each get their own dashboard.Live |media kits| show a creator's last 30 days of TikTok and Instagram stats, including |engagement rate|, and refresh expired TikTok tokens on their own.Brands post |campaigns|, creators submit drafts, and brands approve them or send them back with feedback.|Supabase| for auth and the database, |Backblaze B2| for direct file uploads, and |Stripe| for agency plans.Built with a team of about six from January 2024 to January 2025.I wrote about |200 of 351 commits| and |84%| of the lines added to the source",
+        link1: "https://abetterinfluence.com",
         inprogress: false,
+        sourceCode: "https://github.com/nathanuel0322/betterinfluence-showcase",
     },
     {
         picture: motivationImage,
