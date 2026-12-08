@@ -19,23 +19,13 @@ export const projects = [
         link1: "https://widgie.vip",
     },
     {
-        title: "Infinite Academics Platform",
+        picture: PGOWPImage,
+        title: "Prestigious Gaming on Wheels Plus",
         description:
-            "|Full stack| operations platform for Infinite Academics, the tutoring company I taught for.|React 19| and |Vite| frontend backed by an |Express 5| API and |PostgreSQL| through |Drizzle ORM|, with typed clients generated from an |OpenAPI| spec.Weekly |4R Scorecard| (Reviews, Referrals, Retention, Revenue) and utilization dashboards for tutors and managers.|Family portal|, online courses, in-app messaging, and a companion |mobile app|.Read-only |Square| bookings import and |Clerk| staff approval with an audit trail",
+            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| move through pending, confirmed, postponed, and cancelled states, with confirmation emails, scheduled reminders, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews",
+        link1: "https://www.prestigiousgamingonwheelsplus.com/",
         inprogress: false,
-    },
-    {
-        title: "Fishers of Men",
-        description:
-            "|React Native| app built with |Expo| for finding nearby churches and joining a home church community.Members share |prayer requests| and encouragement in each church's feed.|Supabase| backend with Postgres |row level security|, auth, storage, and |realtime| updates.Church directory imported from |OpenStreetMap| data.Church staff can |claim and verify| their listing, with moderation tools and report emails sent from a |Supabase Edge Function|",
-        inprogress: true,
-    },
-    {
-        title: "Baked Goods by Daniel",
-        description:
-            "|NextJS| and |React 19| site for a home bakery.Scrolling |marquee menu| and a featured dish showcase.Styled with |Tailwind CSS 4| and |React Bootstrap|.Social links so customers can follow the bakery",
-        link1: "https://bakedgoodsbydaniel.vercel.app",
-        inprogress: false,
+        sourceCode: "https://github.com/nathanuel0322/pgowp",
     },
     {
         picture: ABetterImpactImage,
@@ -45,6 +35,40 @@ export const projects = [
         link1: "https://abetterinfluence.com",
         inprogress: false,
         sourceCode: "https://github.com/nathanuel0322/betterinfluence-showcase",
+    },
+    {
+        picture: AceWiseImage,
+        title: "AceWise",
+        description:
+            "|React| and |TypeScript| career-readiness platform used by students from |over 15 schools| in New York City.Each student follows one path: discover their interests, meet a mentor, work through |interactive modules|, take an internship, and apply for jobs.Instructors build slide-based lessons with text, image, video, and quiz blocks, and assign |surveys| whose completion rose |73%| after real-time notifications went in.Admins import rosters from |Excel or CSV|, drag students into groups, and send every student an email invite on save.|Supabase| for auth, the database, and live updates, and |Backblaze B2| for direct file uploads.Built with a small team from October 2023 to November 2024.I wrote |182 of 327 commits| and |81%| of the lines added to the source",
+        inprogress: false,
+        sourceCode: "https://github.com/nathanuel0322/acewise-showcase",
+    },
+    {
+        title: "Fishers of Men",
+        description:
+            "|React Native| app built with |Expo| for finding nearby churches and joining a home church community.Members share |prayer requests| and encouragement in each church's feed.|Supabase| backend with Postgres |row level security|, auth, storage, and |realtime| updates.Church directory imported from |OpenStreetMap| data.Church staff can |claim and verify| their listing, with moderation tools and report emails sent from a |Supabase Edge Function|",
+        inprogress: true,
+    },
+    {
+        title: "copycheck",
+        description:
+            "|NodeJS| command-line tool that spellchecks and grammar-checks the user-facing text in a git repo.Pulls out only the text a person will read: |JSX| text, prose strings, visible |HTML|, and |Markdown| paragraphs, so identifiers and class names aren't flagged.|cspell| for spelling and a local |LanguageTool| server for grammar, so the text never leaves your machine.Ships a |pre-commit hook| that catches mistakes before they land",
+        inprogress: false,
+        sourceCode: "https://github.com/nathanuel0322/copycheck",
+    },
+    {
+        title: "Infinite Academics Platform",
+        description:
+            "|Full stack| operations platform for Infinite Academics, the tutoring company I taught for.|React 19| and |Vite| frontend backed by an |Express 5| API and |PostgreSQL| through |Drizzle ORM|, with typed clients generated from an |OpenAPI| spec.Weekly |4R Scorecard| (Reviews, Referrals, Retention, Revenue) and utilization dashboards for tutors and managers.|Family portal|, online courses, in-app messaging, and a companion |mobile app|.Read-only |Square| bookings import and |Clerk| staff approval with an audit trail",
+        inprogress: false,
+    },
+    {
+        title: "Baked Goods by Daniel",
+        description:
+            "|NextJS| and |React 19| site for a home bakery.Scrolling |marquee menu| and a featured dish showcase.Styled with |Tailwind CSS 4| and |React Bootstrap|.Social links so customers can follow the bakery",
+        link1: "https://bakedgoodsbydaniel.vercel.app",
+        inprogress: false,
     },
     {
         picture: motivationImage,
@@ -63,15 +87,6 @@ export const projects = [
         link2: "http://play.google.com/store/apps/details?id=com.aaa.aaamaintenance",
         inprogress: false,
         sourceCode: "https://github.com/nathanuel0322/aaa",
-    },
-    {
-        picture: PGOWPImage,
-        title: "Prestigious Gaming on Wheels Plus",
-        description:
-            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| move through pending, confirmed, postponed, and cancelled states, with confirmation emails, scheduled reminders, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews",
-        link1: "https://www.prestigiousgamingonwheelsplus.com/",
-        inprogress: false,
-        sourceCode: "https://github.com/nathanuel0322/pgowp",
     },
     {
         picture: truckImage,
