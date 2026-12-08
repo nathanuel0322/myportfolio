@@ -7,25 +7,28 @@ import AceWiseImage from "./assets/images/Acewise.png";
 import PGOWPImage from "./assets/images/PrestigiousPoster.jpg";
 import MobuImage from "./assets/images/mobulogowbackground.png";
 import ABetterImpactImage from "./assets/images/abetterimpact.jpg";
+import PGOWPHome from "./assets/images/pgowp-home.webp";
+import PGOWPBook from "./assets/images/pgowp-book.webp";
+import PGOWPAdmin from "./assets/images/pgowp-admin.webp";
+import PGOWPPrices from "./assets/images/pgowp-prices.webp";
 
 export const projects = [
     // picture, Title, Description and Link
     {
-        picture: "https://i.ibb.co/vQk5rLp/mainimage.jpg",
-        title: "widgie",
-        description: `|React| platform that makes displaying reviews and testimonials on a business owner's website |easy| and |customizable|
-        .Utilizes |Supabase| for database management and authentication.Implemented |Stripe| for subscription payments.Efficiently scrapes reviews from |Google|
-        and |Yelp| using |Puppeteer| and |NodeJS|`,
-        link1: "https://widgie.vip",
-    },
-    {
         picture: PGOWPImage,
         title: "Prestigious Gaming on Wheels Plus",
         description:
-            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| move through pending, confirmed, postponed, and cancelled states, with confirmation emails, scheduled reminders, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews",
+            "|ReactJS| site for Prestigious Gaming on Wheels Plus, a mobile gaming truck business, deployed on |Cloudflare Pages|.Built-in |online booking| with open-time scheduling, add-ons, and |Stripe| deposits, replacing a third-party booking service.Bookings stored in |Cloudflare D1| move through pending, confirmed, postponed, and cancelled states, with confirmation emails, scheduled reminders, and a subscribable |calendar feed|.In-browser |birthday e-invite| generation and a contact form protected by |Cloudflare Turnstile|.|SEO prerendering| and a web-scraping review widget that pulls Yelp and Google reviews.|120 Vitest tests|, including the booking API running in the Workers runtime, run in |GitHub Actions| on every push",
         link1: "https://www.prestigiousgamingonwheelsplus.com/",
         inprogress: false,
         sourceCode: "https://github.com/nathanuel0322/pgowp",
+        // Shown in the Featured Project grid. The dashboard shots use made-up bookings.
+        screenshots: [
+            { src: PGOWPHome, alt: "Prestigious Gaming on Wheels Plus home page" },
+            { src: PGOWPBook, alt: "Online booking page: choose a party package and pay the deposit" },
+            { src: PGOWPAdmin, alt: "Owner dashboard listing upcoming bookings with contact and payment details" },
+            { src: PGOWPPrices, alt: "Owner dashboard editor for party packages and prices" },
+        ],
     },
     {
         picture: ABetterImpactImage,
@@ -56,6 +59,14 @@ export const projects = [
             "|NodeJS| command-line tool that spellchecks and grammar-checks the user-facing text in a git repo.Pulls out only the text a person will read: |JSX| text, prose strings, visible |HTML|, and |Markdown| paragraphs, so identifiers and class names aren't flagged.|cspell| for spelling and a local |LanguageTool| server for grammar, so the text never leaves your machine.Ships a |pre-commit hook| that catches mistakes before they land",
         inprogress: false,
         sourceCode: "https://github.com/nathanuel0322/copycheck",
+    },
+    {
+        picture: "https://i.ibb.co/vQk5rLp/mainimage.jpg",
+        title: "widgie",
+        description: `|React| platform that makes displaying reviews and testimonials on a business owner's website |easy| and |customizable|
+        .Utilizes |Supabase| for database management and authentication.Implemented |Stripe| for subscription payments.Efficiently scrapes reviews from |Google|
+        and |Yelp| using |Puppeteer| and |NodeJS|`,
+        link1: "https://widgie.vip",
     },
     {
         title: "Infinite Academics Platform",

@@ -4,10 +4,27 @@ import { useSpring, animated } from "@react-spring/web";
 import { useInView } from "react-intersection-observer";
 import "../assets/css/mywork.css";
 import { colors } from "../GlobalStyles";
-import WidgieHome from "../assets/images/widgie-home.webp";
-import WidgiePlans from "../assets/images/widgie-plans.webp";
-import WidgieCustomize from "../assets/images/widgie-customize.webp";
-import WidgieAnimation from "../assets/gifs/widgie-animation.gif";
+
+// Splits a project description into bullets at "." and highlights |marked| spans.
+function Description({ text }: { text: string }) {
+    return (
+        <ul className="my-work-item-description">
+            {text.split(".").map((line, index) => (
+                <li key={index}>
+                    {line.split("|").map((part, partIndex) =>
+                        partIndex % 2 === 0 ? (
+                            <span key={partIndex}>{part}</span>
+                        ) : (
+                            <span key={partIndex} className="highlighted">
+                                {part}
+                            </span>
+                        )
+                    )}
+                </li>
+            ))}
+        </ul>
+    );
+}
 
 export default function MyWork() {
     const [ref, inView] = useInView({
@@ -23,7 +40,7 @@ export default function MyWork() {
         transform: inView ? "translateY(0px)" : "translateY(100px)",
     });
 
-    const widgie_innerstrs = projects[0].description.split(".");
+    const [featured, ...others] = projects;
 
     return (
         <animated.div id="my-work" ref={ref} style={props}>
@@ -42,68 +59,30 @@ export default function MyWork() {
                 </p>
                 <div id="new-project-inner" className="flex flex-row justify-between items-center gap-[2vw]">
                     <div id="new-project-item" className="my-work-item w-[30%] bg-black p-4 text-white rounded-xl">
-                        <div>{projects[0].picture && <img src={projects[0].picture} alt={projects[0].title} />}</div>
-                        <div className="my-work-item-title">{projects[0].title}</div>
+                        <div>{featured.picture && <img src={featured.picture} alt={featured.title} />}</div>
+                        <div className="my-work-item-title">{featured.title}</div>
                         <div></div>
-                        <ul className="my-work-item-description">
-                            {widgie_innerstrs.map((item, index) => {
-                                return (
-                                    <li key={index}>
-                                        {/* find "|" within the string, if any */}
-                                        {item.split("|").map((subitem, subindex) => {
-                                            if (subindex % 2 === 0) {
-                                                return <span key={subindex}>{subitem}</span>;
-                                            }
-                                            return (
-                                                <span key={subindex} className="highlighted">
-                                                    {subitem}
-                                                </span>
-                                            );
-                                        })}
-                                    </li>
-                                );
-                            })}
-                        </ul>
-                        <Button
-                            href={projects[0].link1}
-                            text={projects[0].inprogress ? "In Progress" : "View Project"}
-                        />
+                        <Description text={featured.description} />
+                        <Button href={featured.link1} text={featured.inprogress ? "In Progress" : "View Project"} />
+                        {featured.sourceCode && (
+                            <Button href={featured.sourceCode} text="View Source Code" className="srccode" />
+                        )}
                     </div>
                     <div id="new-project-img-grid" className="grid grid-cols-2 gap-4 h-fit w-[70%] items-center">
-                        <img src={WidgieHome} alt="widgie home page" loading="lazy" />
-                        <img src={WidgiePlans} alt="widgie subscription plans" loading="lazy" />
-                        <img src={WidgieCustomize} alt="widgie widget customization screen" loading="lazy" />
-                        <img src={WidgieAnimation} alt="widgie review widget animating on a site" loading="lazy" />
+                        {featured.screenshots?.map((shot) => (
+                            <img key={shot.src} src={shot.src} alt={shot.alt} loading="lazy" />
+                        ))}
                     </div>
                 </div>
             </div>
             <animated.div style={textprops} id="my-work-items">
-                {projects.slice(1).map((item, index) => {
-                    const innerstrs = item.description.split(".");
+                {others.map((item, index) => {
                     return (
                         <div key={index} className="my-work-item">
                             <div>{item.picture && <img src={item.picture} alt={item.title} loading="lazy" />}</div>
                             <div className="my-work-item-title">{item.title}</div>
                             <div></div>
-                            <ul className="my-work-item-description">
-                                {innerstrs.map((item, index) => {
-                                    return (
-                                        <li key={index}>
-                                            {/* find "|" within the string, if any */}
-                                            {item.split("|").map((subitem, subindex) => {
-                                                if (subindex % 2 === 0) {
-                                                    return <span key={subindex}>{subitem}</span>;
-                                                }
-                                                return (
-                                                    <span key={subindex} className="highlighted">
-                                                        {subitem}
-                                                    </span>
-                                                );
-                                            })}
-                                        </li>
-                                    );
-                                })}
-                            </ul>
+                            <Description text={item.description} />
                             {(item.link1 || item.inprogress) && (
                                 <Button
                                     href={item.link1}

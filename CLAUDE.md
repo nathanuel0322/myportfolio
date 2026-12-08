@@ -16,7 +16,7 @@ Project/experience content lives in `src/projectarr.ts` as typed arrays (`projec
 - `description` strings use `.` as a bullet-item delimiter (split into `<li>` items).
 - `|text|` marks a highlighted span within a bullet (alternating segments render as `highlighted` / `highlighted-white`).
 - Because `.` splits bullets, names containing dots must be written without them (`NextJS`, `NodeJS`, not `Next.js`).
-- `projects[0]` is the "Featured Project" card in `mywork.tsx`, which hardcodes widgie's screenshot grid — reordering the array changes the featured card.
+- `projects[0]` is the "Featured Project" card in `mywork.tsx`; its image grid comes from that project's `screenshots` array, so give a project `screenshots` before moving it first.
 - `link1` must be a public URL that actually loads, and `sourceCode` must be a public repo (a private repo 404s for visitors). With neither, set `inprogress: true` to show an "In Progress" label, or the card shows no button.
 - `src/components/Buttons.tsx` renders an `<a target="_blank">` when it has a link and a plain `<span>` for "In Progress"/no link; use it for project and source-code links rather than `window.open` buttons.
 - The `<noscript>` fallback in `index.html` duplicates the content for crawlers; update it when the arrays change.
