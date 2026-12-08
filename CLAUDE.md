@@ -39,6 +39,7 @@ The "My Homelab" section is sourced from `../homelab` (a separate private repo).
 - `js-yaml` (CVE-2026-59869/59870, quadratic-CPU DoS via YAML merge keys) — fixed by `npm audit fix` plus removal of the `react-spring` umbrella package's React Native toolchain in `5f7d88c`, which was the other source of the vulnerable 3.x line.
 - Tailwind v3 build chain (`chokidar`/`braces`/`micromatch`/`fast-glob`, then the only open Dependabot alert): fixed by migrating to Tailwind v4 (`tailwindcss` ^4 + `@tailwindcss/vite`), which drops `postcss`/`autoprefixer` and the v3 file watcher/glob dependencies.
 - `cross-spawn` (GHSA-ghv9-86vm-4v8m, Dependabot #165, critical; Windows batch-file command injection), dev-only via `eslint-plugin-react-hooks` → `eslint` 8: fixed by `npm audit fix` (7.0.6 → 7.1.2, lockfile only).
+- `glob` (GHSA-c6wh-w8c3-cv3g, Dependabot #166, moderate), dev-only via `eslint` 8 → `flat-cache` 3 → `rimraf` 3: fixed in `411af1e` by moving to eslint 9; the unused eslint setup (no lint script, config needed an uninstalled TS parser) was then removed entirely.
 
 ## Known remaining vulnerabilities
 None. `npm audit` reports 0 vulnerabilities. `fast-glob`/`micromatch`/`braces` are still in the tree via `gh-pages` → `globby`, at patched versions.
