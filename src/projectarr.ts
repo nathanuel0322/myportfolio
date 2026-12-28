@@ -61,6 +61,12 @@ export const projects = [
         sourceCode: "https://github.com/nathanuel0322/copycheck",
     },
     {
+        title: "Earshot",
+        description:
+            "|Wrist-worn| conversation recorder I designed and built: a |Seeed XIAO ESP32-S3 Sense| and a 1000 mAh LiPo in a |3D-printed| snap-fit pod modeled in |OpenSCAD|, on a stock Apple Watch band.|C++| firmware records gapless |5-minute WAV| chunks to an SD card and uploads them over |Wi-Fi| every 15 minutes without pausing the recording.|Over-the-air| firmware updates with |automatic rollback|: a new build stays on trial until it completes a full sync.A VM on my |Proxmox| homelab transcribes the audio with |Whisper|, and |Claude| writes a summary of the day's conversations three times a day, pushed to my phone.Summaries live on a page reachable only over |Tailscale|.A double-tap sends a spoken command to |Home Assistant|.A recording light and a |mute button| show and control when it's listening",
+        inprogress: true,
+    },
+    {
         picture: "https://i.ibb.co/vQk5rLp/mainimage.jpg",
         title: "widgie",
         description: `|React| platform that makes displaying reviews and testimonials on a business owner's website |easy| and |customizable|
